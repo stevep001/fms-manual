@@ -17,8 +17,7 @@ If you event has the full official electronics you should not use FMS Off-Season
 At a very basic level the Field Management System consists of a router, switches and a laptop/desktop with the FMS software. In the above diagram, the six driver station computers can be seen connected to 
 switches on either side of the field (shown with red and blue lines). The switches are then connected to the router, which usually resides on the scoring table. 
 In most scenarios, the red drivers should be on the right of the scorekeeper, as that is the way the software is configured to appear visually.
-In the above diagram, an external monitor (such as a projector or TV) is used to show the Audience Display. The Audience Display runs in a browser on a separate desktop or laptop, which is connected to the router via Ethernet and to the projector or TV.
-The Audience Display should not be run on the FMS machine.
+The above diagram shows an external monitor (such as a projector or TV) connected to the FMS machine to show the Audience Display. The Audience Display now runs in a browser on a separate desktop or laptop, so connect the projector or TV to that machine instead, and connect that machine to the router via Ethernet.
 
 Wiring
 ------
